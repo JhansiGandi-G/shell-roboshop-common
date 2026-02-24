@@ -14,7 +14,7 @@ MYSQL_HOST=mysql.daws88s.online
 
 mkdir -p $LOGS_FOLDER
 
-echo "$(date "+%Y-%m-%d %H:%M:%S") | Script started executing at: $(date)" | tee -a $LOGS_FILE
+echo -e "$(date "+%Y-%m-%d %H:%M:%S") | Script started executing at: $(date)" | tee -a $LOGS_FILE
 
 check_root(){
     if [ $USERID -ne 0 ]; then
